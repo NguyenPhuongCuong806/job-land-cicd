@@ -34,5 +34,6 @@ jobs:
         working-directory: ./BE-Job
         run: | 
             docker build -t backend-jobland:latest .
+            aws ecr get-login-password --region ap-southeast-1 | docker login --username AWS --password-stdin 183004895411.dkr.ecr.ap-southeast-1.amazonaws.com
             docker tag backend-jobland:latest 183004895411.dkr.ecr.ap-southeast-1.amazonaws.com/backend-jobland:latest
             docker push 183004895411.dkr.ecr.ap-southeast-1.amazonaws.com/backend-jobland:latest
