@@ -33,6 +33,6 @@ jobs:
       - name: Build and Push Docker Image
         working-directory: ./BE-Job
         run: | 
-            docker build -t BE-Job:latest .
-            docker tag BE-Job:latest 183004895411.dkr.ecr.ap-southeast-1.amazonaws.com/backend-jobland:latest
+            docker build -t backend-jobland:latest .
+            docker tag backend-jobland:latest 183004895411.dkr.ecr.ap-southeast-1.amazonaws.com/backend-jobland:latest
             docker push 183004895411.dkr.ecr.ap-southeast-1.amazonaws.com/backend-jobland:latest
