@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Thông Tin Tài Khoản @JobLand</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+</head>
+
+<body
+    style="margin: 0; padding: 0; min-width: 100%; font-family: Arial, sans-serif; font-size: 16px; line-height: 1.5; background-color: #FAFAFA; color: #222222;">
+    <div style="max-width: 600px; margin: 0 auto; border-radius: 4px;overflow: hidden;">
+        <div style="background: linear-gradient(269.85deg, #54151C 0%, #121212 54.89%); padding: 24px; color: #ffffff;">
+            <table width="100%" cellpadding="0" cellspacing="0" style="width: 100%;">
+                <tr>
+                    <td align="left" style="width: 20%;">
+                        <img src="https://jobland-logo.s3.ap-southeast-1.amazonaws.com/1.png" height="60px" width="60px"
+                            style="display: block;" />
+                    </td>
+                    <td align="center" style="width: 60%;">
+                        <h5 style="font-size: 20px; font-weight: 700; margin: 0;">Chào mừng bạn đến với @JobLand!</h5>
+                    </td>
+                    <td style="width: 20%;" align="right">
+                        <!-- Ảnh bên phải, căn về lề phải -->
+                        <img src="https://jobland-logo.s3.ap-southeast-1.amazonaws.com/botmail.png" height="60px"
+                            width="60px" style="display: block;" />
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <div style="padding: 24px; background-color: #ffffff;">
+            <p>Xin chào <span th:text="${name}"></span>,</p>
+            <p>Chúng tôi rất vui thông báo rằng tài khoản của bạn trên hệ thống <strong>@JobLand</strong> đã được tạo
+                thành công. Dưới đây là thông tin đăng nhập của bạn:</p>
+
+            <p><strong>Tên tài khoản:</strong> <span th:text="${account.email}"></span></p>
+            <p><strong>Mật khẩu:</strong> <span th:text="${account.passWord}"></span></p>
+
+            <p>Vui lòng đăng nhập vào hệ thống và thay đổi mật khẩu ngay sau lần đăng nhập đầu tiên để đảm bảo an toàn
+                cho tài khoản của bạn.</p>
+
+            <h3 style="text-align: center; color: #54151C;">Hướng dẫn đăng nhập</h3>
+            <ul>
+                <li>Truy cập: <a href="https://yourwebsite.com/login" target="_blank"
+                        style="color: #54151C; text-decoration: none;">https://yourwebsite.com/login</a></li>
+                <li>Nhập thông tin tài khoản và mật khẩu.</li>
+                <li>Thay đổi mật khẩu sau khi đăng nhập lần đầu.</li>
+            </ul>
+
+            <p style="margin-top: 24px;">Nếu có bất kỳ thắc mắc nào, vui lòng liên hệ đội ngũ hỗ trợ tại <a
+                    href="mailto:botjobland@gmail.com"
+                    style="color: #54151C; text-decoration: none;">support@jobland.com</a>.</p>
+        </div>
+
+        <div style="background-color: #f6f6f6; padding: 24px; text-align: center;">
+            <p style="margin: 0;">Cảm ơn bạn đã tin tưởng sử dụng @JobLand.</p>
+            <p style="margin: 0;">Chúc bạn một ngày tốt lành!</p>
+        </div>
+    </div>
+</body>
+
+</html>

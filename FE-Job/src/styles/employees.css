@@ -1,0 +1,36 @@
+@media screen and (max-width: 400px) {
+    .list-skill {
+        display: none !important;
+    }
+}
+
+.tag-label {
+    display: inline-flex;
+    background-color: #ff9119;
+    align-items: center;
+    padding: 4px 12px;
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+    font-size: 14px;
+    color: #fff;
+    font-weight: 600;
+    position: absolute;
+    right: 0;
+}
+
+.tag-label::after {
+    border-top: 8px solid #ff9119;
+    content: "";
+    position: absolute;
+    top: 100%;
+    right: 0%;
+    width: 0;
+    height: 0;
+    border-left: 8px solid transparent;
+}
+
+@media screen and (max-width: 550px) {
+    .mui-1apymks-MuiPaper-root-MuiPopover-paper-MuiMenu-paper {
+        left: 11px !important;
+    }
+}

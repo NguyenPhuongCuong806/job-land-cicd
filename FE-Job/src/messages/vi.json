@@ -1,0 +1,249 @@
+{
+    "HomePage": {
+        "titleCompany": "Nhà tuyển dụng hàng đầu",
+        "titleJob": "Các công việc phổ biến",
+        "banner": {
+            "title": {
+                "countJob": "1,031 việc làm IT",
+                "forDeveloper": "cho các lập trình viên",
+                "quantity": "Chất"
+            },
+            "select": {
+                "all": "Tất cả thành phố",
+                "haNoi": "Hà Nội",
+                "hCM": "Hồ Chí Minh",
+                "daNang": "Đà Nẵng",
+                "other": "Khác"
+            },
+            "input": "Nhập từ khóa theo kỹ năng, công ty...",
+            "suggest": "Gợi ý dành cho bạn",
+            "search": "Tìm kiếm"
+        },
+        "company": {
+            "job": "Việc làm"
+        },
+        "job": {
+            "stopApply": "Ngừng tuyển dụng sau",
+            "time": "ngày",
+            "temporarilySuspended": "Tạm ngưng"
+        }
+    },
+    "login": {
+        "title": "Chào mừng bạn đến với",
+        "loginGG": "Đăng nhập bằng google",
+        "or": "hoặc",
+        "loginEmail": "Đăng nhập bằng Email",
+        "accountNotReady": "Bạn chưa có tài khoản?",
+        "register": "Đăng ký ngay",
+        "errorEmail": "Thông tin chưa được nhập hoặc email không hợp lệ",
+        "errorPassword": "Thông tin bắt buộc",
+        "error": "Vui lòng thử lại bằng tài khoản khác",
+        "errorNetWork": "Vui lòng thử lại"
+    },
+    "register": {
+        "title": "Đăng ký tài khoản",
+        "name": "Họ và tên",
+        "registerEmail": "Đăng ký bằng Email",
+        "accountAlReady": "Bạn đã có tài khoản",
+        "login": "Đăng nhập ngay",
+        "errorEmail": "Thông tin chưa được nhập hoặc email không hợp lệ",
+        "errorPassword": "Thông tin bắt buộc"
+    },
+    "Header": {
+        "Jobs": {
+            "title": "Việc làm IT",
+            "JobITBySkill": "Việc làm IT theo kỹ năng",
+            "JobITByLevel": "Việc làm IT theo cấp bậc",
+            "JobITByCompany": "Việc làm IT theo công ty",
+            "JobITByCity": "Việc làm IT theo thành phố"
+        },
+        "Company": "Công ty",
+        "Blog": "Blog",
+        "ForEmployers": "Nhà tuyển dụng",
+        "SignIn": "Đăng nhập",
+        "SignUp": "Đăng ký",
+        "menuHeader": {
+            "profile": "Hồ sơ và CV",
+            "myJob": "Việc làm của tôi",
+            "subscriber": "Đăng ký nhận email",
+            "logout": "Đăng xuất"
+        }
+    },
+    "InfoCompany": {
+        "showCompany": "Xem công ty",
+        "title": "Thông tin chung",
+        "companyModel": "Mô hình công ty",
+        "industry": "Lĩnh vực công ty",
+        "companySize": "Quy mô công ty",
+        "country": "Quốc gia",
+        "workHours": "Thời gian làm việc",
+        "overtTime": "Làm việc ngoài giờ",
+        "companyIntroduction": "Giới thiệu công ty",
+        "ourExpertise": "Chuyên môn của chúng tôi",
+        "jobOpenings": "Việc làm đang tuyển dụng",
+        "assessment": "Đánh giá",
+        "introduction": "giới thiệu",
+        "writeAssessment": "Viết đánh giá",
+        "follow": "Theo dõi",
+        "unFollow": "Hủy theo dõi",
+        "current": "Hiện tại",
+        "notJob": "không có vị trí nào đang tuyển dụng"
+    },
+    "profile": {
+        "role": "Chức danh",
+        "address": "Địa chỉ hiện tại",
+        "age": "Tuổi",
+        "select": {
+            "male": "Nam",
+            "female": "Nữ",
+            "other": "Khác"
+        },
+        "gender": "Giới tính",
+        "title": "Quản lý CV",
+        "contentTitle": "Tải CV của bạn bên dưới để có thể sử dụng xuyên suốt quá trình tìm việc",
+        "name": "Họ và tên",
+        "update": "Sửa",
+        "delete": "Xóa",
+        "cancel": "Hủy",
+        "save": "Lưu",
+        "titleInfo": "Thông tin cá nhân"
+    },
+    "myJob": {
+        "saved": "Đã lưu",
+        "notSaved": "Bạn có 0 Việc làm đã lưu",
+        "notApplied": "Bạn có 0 Việc làm đã ứng tuyển",
+        "notSuggest": "Bạn không có công việc gợi ý",
+        "applied": "Đã ứng tuyển",
+        "suggestForYou": "Gợi ý dành cho bạn",
+        "titleJobSaved": "Việc làm đã lưu",
+        "titleJobApply": "Việc làm đã ứng tuyển",
+        "applyTime": "Thời gian ứng tuyển",
+        "jobSuggest": "Việc làm dành cho bạn",
+        "stopApply": "Ngừng tuyển dụng sau",
+        "time": "ngày",
+        "temporarilySuspended": "Tạm ngưng"
+    },
+    "subscriberToEmail": {
+        "title": "Job Robot - thông báo về việc làm mới và đánh giá công ty",
+        "content": "Đăng ký Job Robot để không bỏ lỡ việc làm phù hợp với kỹ năng của bạn. Nhận thêm thông báo khi công ty bạn yêu thích có lượt review hay việc làm mới.",
+        "titleSkill": "Kỹ năng đã đăng ký",
+        "titleCompany": "Công ty đã đăng ký",
+        "subscriber": "Đăng ký",
+        "subscribered": "Đã đăng ký",
+        "temporarilySuspended": "Tạm ngưng",
+        "skillOrRole": "Kỹ năng, Chức vụ",
+        "company": "Công ty",
+        "notSkill": "Bạn chưa đăng ký skill",
+        "notCompany": "Bạn chưa đăng ký company"
+    },
+    "companies": {
+        "title": "Danh sách các nhà tuyển dụng"
+    },
+    "jobs": {
+        "title": "Danh sách các công việc"
+    },
+    "job": {
+        "titleApply": "Bạn đã gửi CV cho vị trí này vào ngày",
+        "viewCV": "Xem CV đã nộp",
+        "accept": "Chấp nhận",
+        "up": "Đăng",
+        "apply": "Ứng tuyển",
+        "reapply": "Ứng tuyển lại"
+    },
+    "reviews": {
+        "titleGeneral": "Đánh giá chung",
+        "titleReview": "đánh giá",
+        "month": "Tháng",
+        "year": "năm"
+    },
+    "review": {
+        "thank": {
+            "title": "Tuyệt vời! Đánh giá của bạn đã được ghi nhận",
+            "content": "Chúng tôi sẽ thông báo đến bạn khi đánh giá của bạn dành cho Công ty",
+            "contentLast": "được kiểm duyệt.",
+            "backCompany": "Quay lại công ty"
+        },
+        "back": "Quay lại",
+        "title": "Đánh giá chung",
+        "titleInput": "Tiêu đề",
+        "prefer": "Điều làm bạn thích làm việc tại đây",
+        "solution": "Đề nghị cải thiện",
+        "input": "Nhập nội dung",
+        "error": "Thêm nội dung",
+        "sendReview": "Gửi đánh giá"
+    },
+    "application": {
+        "thank": {
+            "title": "Tuyệt vời! CV của bạn đã được ghi nhận",
+            "titleInfo": "Chúng tôi đã nhận được CV của bạn cho:",
+            "role": "Vị trí:",
+            "company": "Công ty:",
+            "content": "CV của bạn sẽ được gửi tới nhà tuyển dụng sau khi được JobLand xét duyệt. Vui lòng theo dõi email",
+            "contentLast": "để cập nhật thông tin về tình trạng CV."
+        },
+        "back": "Quay lại",
+        "titleCV": "CV ứng tuyển",
+        "upNewCV": "Tải CV mới",
+        "currentCV": "Sử dụng CV hiện tại",
+        "support": "Hỗ trợ định dạng .doc .docx .pdf, không chứa mật khẩu bảo vệ, dung lượng dưới 3MB",
+        "titleLetter": "Thư xin việc (không bắt buộc)",
+        "contentLetter": "Những kỹ năng, dự án hay thành tựu nào chứng tỏ bạn là một ứng viên tiềm năng cho vị trí ứng tuyển này?",
+        "input": "Nêu nhiều ví dụ cụ thể để làm hồ sơ ứng tuyển của bạn thuyết phục hơn...",
+        "sendCV": "Gửi CV của tôi"
+    },
+    "employees": {
+        "titleHeader": "Nhà tuyển dụng",
+        "title": "Tìm kiếm Nhân tài phù hợp",
+        "content": "Để lại thông tin liên hệ để nhận tư vấn từ Phòng Chăm sóc Khách hàng của JobLand.",
+        "thank": {
+            "title": "Tuyệt vời! Yêu cầu của bạn đã được ghi nhận và kiểm duyệt",
+            "content": "Chúng tôi sẽ sớm liên hệ với bạn để trao đổi về các quyền của công ty sau khi yêu cầu được kiểm duyệt."
+        },
+        "form": {
+            "titleCus": "Thông tin Quý khách",
+            "name": "Họ và tên",
+            "role": "Chứ vụ",
+            "email": "Email làm việc",
+            "phoneNumber": "Số điện thoại",
+            "titleCompany": "Thông tin Công Ty",
+            "nameCompany": "Tên công ty",
+            "addressCompany": "Địa chỉ công ty",
+            "accountAllReady": "Đã có tài khoản Khách hàng?",
+            "login": "Đăng nhập",
+            "contact": "Liên hệ tôi"
+        },
+        "error": {
+            "name": "Vui lòng điền tên của bạn",
+            "role": "Vui lòng điền chức vụ của bạn",
+            "email": "Vui lòng điền email của bạn",
+            "phoneNumber": "Vui lòng điền số điện thoại liên hệ",
+            "nameCompany": "Vui lòng điền tên công ty",
+            "addressCompany": "Vui lòng điền địa chỉ công ty"
+        },
+        "phoneHCM": "Hotline Hồ Chí Minh",
+        "phoneHN": "Hotline Hà Nội",
+        "workTime": "Thời gian làm việc",
+        "monday": "Thứ 2",
+        "friday": "Thứ 6"
+    },
+    "metadata": {
+        "home": {
+            "title": "JOBLAND - Trang chủ | Tìm việc làm hàng đầu tại Việt Nam",
+            "description": "Khám phá cơ hội nghề nghiệp từ hàng ngàn công ty tại Việt Nam. Đăng ký ngay để nhận thông tin việc làm phù hợp với kỹ năng và kinh nghiệm của bạn.",
+            "openGraph": {
+                "title": "JOBLAND - Tìm kiếm cơ hội việc làm hàng đầu tại Việt Nam",
+                "description": "Khám phá hàng nghìn cơ hội nghề nghiệp tại Việt Nam. Đăng ký tại JobLand để nhận thông báo việc làm tùy chỉnh phù hợp với chuyên môn của bạn.",
+                "url": "https://phuongcuong.click",
+                "type": "website",
+                "images": {
+                    "url": "https://phuongcuong.click/assets/logo/Artboard 1.png",
+                    "width": 1200,
+                    "height": 630,
+                    "alt": "JobLand - Nền tảng nghề nghiệp của bạn tại Việt Nam"
+                },
+                "locale": "vi_VN",
+                "siteName": "JobLand"
+            }
+        }
+    }
+}

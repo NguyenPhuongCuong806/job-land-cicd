@@ -1,0 +1,248 @@
+{
+    "HomePage": {
+        "titleCompany": "Top Recruiter",
+        "titleJob": "Popular Jobs",
+        "banner": {
+            "title": {
+                "countJob": "1,031 IT Jobs for",
+                "forDeveloper": "Developers",
+                "quantity": "Quantity"
+            },
+            "select": {
+                "all": "All Cities",
+                "haNoi": "Hanoi",
+                "hCM": "Ho Chi Minh City",
+                "daNang": "Da Nang",
+                "other": "Others"
+            },
+            "input": "Enter keywords based on skills, company...",
+            "suggest": "Suggestions for you",
+            "search": "Search"
+        },
+        "company": {
+            "job": "Jobs"
+        },
+        "job": {
+            "stopApply": "Stop applying after",
+            "time": "days",
+            "temporarilySuspended": "Temporarily suspended"
+        }
+    },
+    "login": {
+        "title": "Welcome to",
+        "loginGG": "Sign in with Google",
+        "or": "or",
+        "loginEmail": "Sign in with Email",
+        "accountNotReady": "Don't have an account?",
+        "register": "Register now",
+        "errorEmail": "Information is missing or the email is invalid",
+        "errorPassword": "This field is required",
+        "error": "Please try again with a different account",
+        "errorNetWork": "Please try again"
+    },
+    "register": {
+        "title": "Register an Account",
+        "name": "Full Name",
+        "registerEmail": "Register with Email",
+        "accountAlReady": "Already have an account?",
+        "login": "Log in now",
+        "errorEmail": "Information is missing or the email is invalid",
+        "errorPassword": "This field is required"
+    },
+    "Header": {
+        "Jobs": {
+            "title": "Jobs",
+            "JobITBySkill": "IT jobs by skill",
+            "JobITByLevel": "IT jobs by level",
+            "JobITByCompany": "IT jobs by company",
+            "JobITByCity": "IT jobs by city"
+        },
+        "Company": "Companies",
+        "Blog": "Blog",
+        "ForEmployers": "For Employers",
+        "SignIn": "Login",
+        "SignUp": "Register",
+        "menuHeader": {
+            "profile": "Profile and CV",
+            "myJob": "My Jobs",
+            "subscriber": "Subscribe to Email",
+            "logout": "Logout"
+        }
+    },
+    "InfoCompany": {
+        "showCompany": "View Company",
+        "title": "General Information",
+        "companyModel": "Company model",
+        "industry": "Industry",
+        "companySize": "Company size",
+        "country": "Country",
+        "workHours": "Working hours",
+        "overtTime": "Overtime",
+        "companyIntroduction": "Company Introduction",
+        "ourExpertise": "Our Expertise",
+        "jobOpenings": "Job Openings",
+        "assessment": "Assessment",
+        "introduction": "Introduction",
+        "writeAssessment": "Write Assessment",
+        "follow": "Follow",
+        "unFollow": "UnFollow",
+        "current": "Currently",
+        "notJob": "has no open positions"
+    },
+    "profile": {
+        "role": "Job Title",
+        "address": "Current Address",
+        "age": "Age",
+        "gender": "Gender",
+        "select": {
+            "male": "MALE",
+            "female": "FEMALE",
+            "other": "OTHER"
+        },
+        "title": "CV Management",
+        "contentTitle": "Upload your CV below to use throughout your job search",
+        "name": "Full Name",
+        "update": "Update",
+        "delete": "Delete",
+        "cancel": "Cancel",
+        "save": "Save",
+        "titleInfo": "Personal Information"
+    },
+    "myJob": {
+        "saved": "Saved",
+        "notSaved": "You have 0 Saved Jobs",
+        "notApplied": "You have 0 Applied Jobs",
+        "notSuggest": "You have no job suggestions",
+        "applied": "Applied",
+        "suggestForYou": "Suggestions for You",
+        "titleJobSaved": "Saved Jobs",
+        "titleJobApply": "Applied Jobs",
+        "applyTime": "Application Time",
+        "jobSuggest": "Jobs for You",
+        "stopApply": "Stop Applying After",
+        "time": "days",
+        "temporarilySuspended": "Temporarily Suspended"
+    },
+    "subscriberToEmail": {
+        "title": "Job Robot - Notifications for New Jobs and Company Reviews",
+        "content": "Subscribe to Job Robot to never miss jobs that match your skills. Receive additional notifications when your favorite companies have new reviews or job openings.",
+        "titleSkill": "Registered Skills",
+        "titleCompany": "Registered Companies",
+        "subscriber": "Subscribe",
+        "subscribered": "Subscribed",
+        "temporarilySuspended": "Temporarily Suspended",
+        "skillOrRole": "Skills, Role",
+        "company": "Company",
+        "notSkill": "You have not registered any skills"
+    },
+    "companies": {
+        "title": "List of Employers"
+    },
+    "jobs": {
+        "title": "List of Jobs"
+    },
+    "job": {
+        "titleApply": "You submitted your CV for this position on",
+        "viewCV": "View submitted CV",
+        "accept": "Accept",
+        "up": "Post",
+        "apply": "Apply",
+        "reapply": "Reapply"
+    },
+    "reviews": {
+        "titleGeneral": "Overall Review",
+        "titleReview": "Review",
+        "month": "Month",
+        "year": "Year"
+    },
+    "review": {
+        "thank": {
+            "title": "Great! Your review has been recorded",
+            "content": "We will notify you once your review for the company",
+            "contentLast": "has been moderated.",
+            "backCompany": "Back to Company"
+        },
+        "back": "Back",
+        "title": "General Review",
+        "titleInput": "Title",
+        "prefer": "What makes you enjoy working here",
+        "solution": "Suggested Improvements",
+        "input": "Enter content",
+        "error": "Add content",
+        "sendReview": "Submit Review"
+    },
+    "application": {
+        "thank": {
+            "title": "Great! Your CV has been recorded",
+            "titleInfo": "We have received your CV for:",
+            "role": "Position:",
+            "company": "Company:",
+            "content": "Your CV will be sent to the employer after being reviewed by JobLand. Please check your email",
+            "contentLast": "for updates on the status of your CV."
+        },
+        "back": "Back",
+        "titleCV": "Application CV",
+        "upNewCV": "Upload New CV",
+        "currentCV": "Use Current CV",
+        "support": "Supports .doc, .docx, .pdf formats, no password protection, size under 3MB",
+        "titleLetter": "Cover Letter (optional)",
+        "contentLetter": "What skills, projects, or achievements demonstrate that you are a potential candidate for this position?",
+        "input": "Provide specific examples to make your application more convincing...",
+        "sendCV": "Send My CV"
+    },
+    "employees": {
+        "titleHeader": "Employers",
+        "title": "Find the Right Talent",
+        "content": "Leave your contact information to receive advice from JobLand's Customer Care team.",
+        "thank": {
+            "title": "Great! Your request has been received and approved",
+            "content": "We will contact you soon to discuss the company rights once your request has been approved."
+        },
+        "form": {
+            "titleCus": "Your Information",
+            "name": "Full Name",
+            "role": "Position",
+            "email": "Work Email",
+            "phoneNumber": "Phone Number",
+            "titleCompany": "Company Information",
+            "nameCompany": "Company Name",
+            "addressCompany": "Company Address",
+            "accountAllReady": "Already have a Customer Account?",
+            "login": "Log In",
+            "contact": "Contact Me"
+        },
+        "error": {
+            "name": "Please enter your name",
+            "role": "Please enter your position",
+            "email": "Please enter your email",
+            "phoneNumber": "Please enter your contact phone number",
+            "nameCompany": "Please enter the company name",
+            "addressCompany": "Please enter the company address"
+        },
+        "phoneHCM": "Hotline Ho Chi Minh",
+        "phoneHN": "Hotline Hanoi",
+        "workTime": "Working Hours",
+        "monday": "Monday",
+        "friday": "Friday"
+    },
+    "metadata": {
+        "home": {
+            "title": "JOBLAND - Home | Top Job Opportunities in Vietnam",
+            "description": "Explore career opportunities from thousands of companies in Vietnam. Sign up to receive job alerts tailored to your skills and experience.",
+            "openGraph": {
+                "title": "JOBLAND - Find Top Job Opportunities in Vietnam",
+                "description": "Discover thousands of career opportunities in Vietnam. Register on JobLand to receive customized job alerts that match your expertise.",
+                "url": "https://phuongcuong.click",
+                "type": "website",
+                "images": {
+                    "url": "https://phuongcuong.click/assets/logo/Artboard 1.png",
+                    "width": 1200,
+                    "height": 630,
+                    "alt": "JobLand - Your Career Platform in Vietnam"
+                },
+                "locale": "en_US",
+                "siteName": "JobLand"
+            }
+        }
+    }
+}
