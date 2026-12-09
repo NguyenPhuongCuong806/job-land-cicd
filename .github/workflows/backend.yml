@@ -1,0 +1,38 @@
+name: Backend-JOB
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'BE-Job/**'
+  pull_request:
+    branches:
+      - main
+    paths:
+      - 'BE-Job/**'
+
+env:
+  AWS_REGION: ap-southeast-1
+  ECR_REPOSITORY: backend-jobland
+  IMAGE_TAG: latest
+
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+      - name: AWS Login
+        uses: aws-actions/configure-aws-credentials@v2
+        with:
+          aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+          aws-region: ${{ env.AWS_REGION }}
+      - name: Build and Push Docker Image
+        working-directory: ./BE-Job
+        run: | 
+            docker build -t BE-Job:latest .
+            docker tag BE-Job:latest 183004895411.dkr.ecr.ap-southeast-1.amazonaws.com/backend-jobland:latest
+            docker push 183004895411.dkr.ecr.ap-southeast-1.amazonaws.com/backend-jobland:latest
