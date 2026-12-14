@@ -47,7 +47,7 @@ jobs:
             IMAGGE=${{steps.ecr.outputs.registry}}/${{ env.ECR_REPOSITORY }}:${{ github.sha }}
             docker build -t $IMAGGE .
             docker push $IMAGGE
-            echo "image=$IMAGGE" >> $GITHUB_ENV
+            echo "image=$IMAGGE" >> $GITHUB_OUTPUT
       - name: Check ECS Service
         id: ecs-service-check
         run: |
@@ -56,10 +56,10 @@ jobs:
           SERVICE_STATUS=$(aws ecs describe-services --services $SERVICE_NAME --cluster $CLUSTER_NAME --query "services[0].status" --output text)
           echo "Service Status: $SERVICE_STATUS"
           if [ "$SERVICE_STATUS" != "ACTIVE" ]; then
-            echo "check=false" >> $GITHUB_ENV
+            echo "check=false" >> $GITHUB_OUTPUT
             echo "ECS service is not active. Exiting."
           else
-            echo "check=true" >> $GITHUB_ENV
+            echo "check=true" >> $GITHUB_OUTPUT
             echo "ECS service is active. Proceeding with deployment."
           fi
       - name: Download ECS Task Definition
