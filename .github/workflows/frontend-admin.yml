@@ -1,0 +1,87 @@
+name: Frontend-Admin
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'FE-admin-Job/**'
+      - '.github/workflows/frontend-admin.yml'
+  pull_request:
+    branches:
+      - main
+    paths:
+      - 'FE-admin-Job/**'
+      - '.github/workflows/frontend-admin.yml'
+
+env:
+  AWS_REGION: ap-southeast-1
+  ECR_REPOSITORY: frontend-admin-job
+  IMAGE_TAG: latest
+  CLUSTER_NAME: job-land-cluster
+  ECS_REPOSITORY: frontend-admin-job
+  ECS_SERVICE_NAME: frontend-admin-service
+  ECS_CONTAINER_NAME: frontend-applicatiion-service
+
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+      - name: AWS Login
+        uses: aws-actions/configure-aws-credentials@v2
+        with:
+          aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+          aws-region: ${{ env.AWS_REGION }}
+      - name: use ECR
+        id: ecr
+        uses: aws-actions/amazon-ecr-login@v2
+
+      - name: Build and Push Docker Image
+        id: build-image
+        working-directory: ./FE-admin-Job
+        run: | 
+            $IMAGGE=${{steps.ecr.outputs.image}}/$ECR_REPOSITORY:${{ github.sha }}
+            docker build -t $IMAGGE .
+            docker push $IMAGGE
+            echo "image=$IMAGGE" >> $GITHUB_ENV
+      - name: Check ECS Service
+        id: ecs-service-check
+        run: |
+          SERVICE_NAME=${{ env.ECS_SERVICE_NAME }}
+          CLUSTER_NAME=${{ env.CLUSTER_NAME }}
+          SERVICE_STATUS=$(aws ecs describe-services --services $SERVICE_NAME --cluster $CLUSTER_NAME --query "services[0].status" --output text)
+          echo "Service Status: $SERVICE_STATUS"
+          if [ "$SERVICE_STATUS" != "ACTIVE" ]; then
+            echo "check=false" >> $GITHUB_ENV
+            echo "ECS service is not active. Exiting."
+          else
+            echo "check=true" >> $GITHUB_ENV
+            echo "ECS service is active. Proceeding with deployment."
+          fi
+      - name: Download ECS Task Definition
+        if: steps.ecs-service-check.outputs.check == 'true'
+        run: |
+          SERVICE_NAME=${{ env.ECS_SERVICE_NAME }}
+          CLUSTER_NAME=${{ env.CLUSTER_NAME }}
+          TASK_DEFINITION_ARN=$(aws ecs describe-services --services $SERVICE_NAME --cluster $CLUSTER_NAME --query "services[0].taskDefinition" --output text)
+          echo "Task Definition ARN: $TASK_DEFINITION_ARN"
+          aws ecs describe-task-definition --task-definition $TASK_DEFINITION_ARN > task-definition.json
+      - name: render new task definition
+        id: render-task-def
+        if: steps.ecs-service-check.outputs.check == 'true'
+        uses: aws-actions/amazon-ecs-render-task-definition@v1
+        with:
+          task-definition: task-definition.json
+          container-name: ${{ env.ECS_CONTAINER_NAME }}
+          image: ${{ steps.build-image.outputs.image }}
+      - name: Deploy to ECS
+        if: steps.ecs-service-check.outputs.check == 'true'
+        uses: aws-actions/amazon-ecs-deploy-task-definition@v2
+        with:
+          task-definition: ${{ steps.render-task-def.outputs.task-definition }}
+          service: ${{ env.ECS_SERVICE_NAME }}
+          cluster: ${{ env.CLUSTER_NAME }}
