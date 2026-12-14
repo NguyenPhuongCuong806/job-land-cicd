@@ -44,7 +44,7 @@ jobs:
         id: build-image
         working-directory: ./FE-admin-Job
         run: | 
-            $IMAGGE=${{steps.ecr.outputs.registry}}/${{ env.ECR_REPOSITORY }}:${{ github.sha }}
+            IMAGGE=${{steps.ecr.outputs.registry}}/${{ env.ECR_REPOSITORY }}:${{ github.sha }}
             docker build -t $IMAGGE .
             docker push $IMAGGE
             echo "image=$IMAGGE" >> $GITHUB_ENV
