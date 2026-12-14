@@ -21,7 +21,7 @@ env:
   CLUSTER_NAME: job-land-cluster
   ECS_REPOSITORY: backend-jobland
   ECS_SERVICE_NAME: application-backend-service
-  ECS_CONTAINER_NAME: application-backend
+  ECS_CONTAINER_NAME: application-backend-container
 
 
 jobs:
